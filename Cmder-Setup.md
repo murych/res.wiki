@@ -15,4 +15,4 @@
 ## Set up **Sublime Text** inside `cmder`
 1. Download [Sublime Text 3](http://www.sublimetext.com/3) or [Sublime Text 2](http://www.sublimetext.com/2)
 2. Unpack files from archive in `c:\tools\cmder\vendor\sublime\`
-3. Now open **aliases** file from `c:\tools\cmder\config\` with your text editor and add this: `far="%CMDER_ROOT%\vendor\sublime\sublime_text.exe" $1 -new_console:s70H`, restart. From now, when you execute `subl` command, it will launch Sublime inside your console.
+3. Now open **aliases** file from `c:\tools\cmder\config\` with your text editor and add this: `far="%CMDER_ROOT%\vendor\sublime\sublime_text.exe" $1 -new_console:s70H`, restart. From now, when you execute `subl` command, it will launch Sublime inside your console. Also, you can open files with Sublime, using this command: `subl file-name.txt`.
