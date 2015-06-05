@@ -1,1 +1,1 @@
-* [Cmder setup]()
+* [Cmder setup](https://github.com/murych/res/wiki/Cmder-Setup)
